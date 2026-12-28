@@ -8,6 +8,7 @@
   "followUpMode": ["追问模式", "一轮结束后如何消费追问消息"],
   "interruptMode": ["中断模式", "引导消息何时中断工具执行"],
   "btw.inject": ["/btw 引导注入", "向 /btw 请求引导提示时，它会把提示写在 <inject> 标签里并在回答中高亮；按 Alt+I（app.btw.inject）可将其发送到主会话"],
+  "btw.ternActions": ["/btw 与旁注的 Tern 操作", "在 Tern 中，允许 /btw 与旁注回答按你的要求打开新块、标签页、会话与文件；它们绝不会在其中启动命令、输入内容、移动或关闭块"],
   "tui.vimMode": ["Vim 编辑模式", "在输入区使用 Vim 风格的按键与模式"],
   "tui.vimModeDisplay": ["Vim 模式指示", "当前 Vim 模式在状态行中的显示方式"],
   "loop.mode": ["循环模式", "重新提交提示之前，/loop 每轮之间做什么"],
