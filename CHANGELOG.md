@@ -18,6 +18,7 @@
 - 用该脚本补齐 `ui/` 残余界面文案，新增 9 个区域词表（`ui-apps`、`ui-keys`、`ui-advisor`、`ui-panels`、`ui-pickers`、`ui-setup`、`ui-tools`、`ui-transcript`、`ui-remaining`），共 873 条、1013 处替换；19.8.14 词表达 32 区域 2239 条 2698 处，审计与备份重放均严格幂等。样式 token、按键名、命令名、协议名与工具原始输出保持原文。
 - 适配 `omp` 19.8.15：重建 `patch/areas-19.8.15/` 词表（32 区域、2247 条、2706 处替换）——81 条按上游模板重构更新（压缩标识符改名、JSX 渲染路径新锚点、死模板条目删除），新增重试进度、自动重试放弃、顾问只读通告、主题浏览、用量汇总等文案；审计与 dry-run 均 0 未命中，应用后冒烟通过。
 - 插件侧词表补 `btw.ternActions` 设置项（19.8.15 新增，控制 /btw 与旁注是否在 Tern 中打开新块/标签页/会话/文件）：设置覆盖率 549/549（100%）。
+- 适配 `omp` 19.8.16：重建 `patch/areas-19.8.16/`（32 区域、2254 条、2728 处替换，43 条按压缩变量重命名重构），补齐插件管理/设置面板的 `No settings available`、`No matching settings`、`Type to search`、`Search:`、`(not set)`、市场为空提示等 8 条残余英文；插件侧补 `compaction.snapcompactReminder` 设置项，覆盖率 550/550（100%）。
 
 ## 1.1.0
 
