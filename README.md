@@ -24,7 +24,7 @@
 ## 安装
 
 ```bash
-git clone -b feat/omp-19.8.12-catalog git@github.com:red-blakTree/omp-zh.git
+git clone -b source-patch git@github.com:red-blakTree/omp-zh.git
 cd omp-zh
 python3 scripts/patch-omp.py apply
 ```
